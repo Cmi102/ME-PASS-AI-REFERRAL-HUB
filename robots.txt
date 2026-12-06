@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cmi102.github.io/ME-PASS-AI-REFERRAL-HUB/sitemap.xml
